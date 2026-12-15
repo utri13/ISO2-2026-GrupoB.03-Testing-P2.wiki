@@ -1,8 +1,8 @@
 # Informe de testing · Problema 2 (Paso 3)
-
+|  |  |
 |---|---|
 | **Problema 2:** | Asignación de becas universitarias |
-| **Pareja 1 (Paso 3):** | Pareja 1 - Carlos y Ana |
+| **Implementación pruebas (Paso 3):** | Pareja 1 - Carlos y Ana |
 | **Diseño de casos (Paso 2):** | Pareja 3 – Roberto y Alejandro · `Informe_Testing_Problema2.md` (versión del Paso 2 en el historial del repositorio / documento de diseño entregado) |
 | **Código probado (Paso 1):** | Pareja 2 David y Lucas · rama `develop` |
 | **Rama de las pruebas:** | `hotfix/Testing` |
