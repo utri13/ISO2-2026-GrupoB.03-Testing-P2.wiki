@@ -73,22 +73,15 @@ BUILD SUCCESS
 
 ## Cobertura (JaCoCo)
 
-| Paquete | Instrucciones | Ramas | Líneas | Métodos | Clases |
-|---|---|---|---:|---:|---:|
-| `es.uclm.iso2.becas.dominio` | 100% (257/257) | 100% (48/48) | 63/63 | 18/18 | 4/4 |
-| `es.uclm.iso2.becas.ui` | 98% (153/156) | 100% (4/4) | 44/45 | 7/8 | 2/2 |
-| **Total** | **99% (410/413)** | **100% (52/52)** | **107/108** | **25/26** | **6/6** |
+<img width="1326" height="208" alt="Testing" src="https://github.com/user-attachments/assets/2dac7ee3-0729-4485-b28f-ba0b147743c7" />
 
-Detalle por clase (JaCoCo `jacoco.csv`):
 
-| Clase | Instrucciones cubiertas | Ramas cubiertas | Líneas cubiertas | Métodos cubiertos |
-|---|---:|---:|---:|---:|
-| `dominio.AsignadorBecas` | 77/77 (100%) | 24/24 (100%) | 17/17 | 2/2 |
-| `dominio.Estudiante` | 116/116 (100%) | 24/24 (100%) | 32/32 | 11/11 |
-| `dominio.TipoBeca` | 60/60 (100%) | n/a | 12/12 | 4/4 |
-| `dominio.DatosEstudianteInvalidosException` | 4/4 (100%) | n/a | 2/2 | 1/1 |
-| `ui.Consola` | 80/80 (100%) | 2/2 (100%) | 24/24 | 6/6 |
-| `ui.Main` | 73/76 (96%) | 2/2 (100%) | 20/21 | 1/2 |
+Detalle por clase:
+
+<img width="1376" height="230" alt="Detalle testing dominio" src="https://github.com/user-attachments/assets/c4b041cd-3f29-4cdd-9aab-2826adb41be3" />
+
+<img width="1324" height="204" alt="Detalle Testing UI" src="https://github.com/user-attachments/assets/de4665e5-4406-4a49-bada-cb355a9afd04" />
+
 
 Se supera ampliamente el 80% pedido (99% instrucciones, 100% ramas).
 
