@@ -98,10 +98,6 @@ Se supera ampliamente el 80% pedido (99% instrucciones, 100% ramas).
 
 ## Fallos encontrados al implementar el diseño
 
-| Id | Dónde | Descripción | Qué se ha hecho |
-|---|---|---|---|
-| Ninguno | — | No se han detectado fallos en el código al ejecutar los casos del Paso 2. | No se ha modificado el código de producción. |
-
 > **No se ha encontrado ningún fallo en el código:** todos los resultados esperados del Paso 2 coinciden con la implementación.
 
 ## Observaciones
